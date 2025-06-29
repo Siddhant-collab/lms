@@ -13,7 +13,7 @@ export async function createEnrollment({
   paymentId,
   amount,
 }: CreateEnrollmentParams) {
-  return client.create({
+  return await client.create({
     _type: "enrollment",
     student: {
       _type: "reference",
